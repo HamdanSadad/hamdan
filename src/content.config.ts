@@ -21,6 +21,8 @@ const projects = defineCollection({
     showcaseAlt: z.string(),
     heroImage: z.string(),
     heroAlt: z.string(),
+    liveUrl: z.string().optional(),
+    repoUrl: z.string().optional(),
   }),
 });
 

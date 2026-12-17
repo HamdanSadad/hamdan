@@ -11,7 +11,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
  * does. Next adds the charset and viewport meta itself; fonts, global styles
  * and the behaviour scripts are loaded once in src/app/layout.tsx.
  */
-const SITE = process.env.NEXT_PUBLIC_SITE_URL || 'https://elias-vent-next.startfrom.co';
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || 'https://portofolio-hamdan.web.id';
 
 interface Props {
   /** The page path without a trailing slash ("/", "/404", "/projects/<slug>"). The generator passes it. */
@@ -26,7 +26,7 @@ const defaultTitle = `${site.name} | ${site.role}`;
 export default function Base({
   route,
   title = defaultTitle,
-  description = 'Product & motion designer with a decade of turning complex products into simple, living experiences. Selected work, services and awards.',
+  description = 'Hamdan Sadad — Web Developer & Informatics Engineering student at Universitas Muhammadiyah Cirebon building immersive web experiences with Laravel, React, Vue, Next.js, and motion design.',
   children,
 }: Props) {
   // URLs end in a slash, like the Astro build (trailingSlash in next.config.ts).

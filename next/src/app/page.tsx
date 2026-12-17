@@ -8,6 +8,7 @@ import Principles from '@/components/sections/Principles';
 import Ticker from '@/components/sections/Ticker';
 import Services from '@/components/sections/Services';
 import Gallery from '@/components/sections/Gallery';
+import Projects from '@/components/sections/Projects';
 import FAQ from '@/components/sections/FAQ';
 import Contact from '@/components/sections/Contact';
 import Footer from '@/components/sections/Footer';
@@ -25,6 +26,7 @@ export default function Index() {
           <Ticker />
           <Services />
           <Gallery />
+          <Projects />
           <FAQ />
           <Contact />
         </main>

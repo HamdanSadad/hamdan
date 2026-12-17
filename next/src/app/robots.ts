@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 
 export const dynamic = 'force-static';
-const SITE = process.env.NEXT_PUBLIC_SITE_URL || 'https://elias-vent-next.startfrom.co';
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || 'https://portofolio-hamdan.web.id';
 
 /** Hand-written: the Next counterpart of the Astro source's src/pages/robots.txt.ts. */
 export default function robots(): MetadataRoute.Robots {

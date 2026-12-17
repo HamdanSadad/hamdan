@@ -17,7 +17,7 @@ export default function Principles() {
     <>
       <section className="principles container">
         <div className="principles-header">
-          <ScrollWords as="h2" className="h2 balance principles-heading" text={`Here are ${site.principles.length} principles you can always expect from me`} />
+          <ScrollWords as="h2" className="h2 balance principles-heading" text="What I Bring to the Table" />
         </div>
         <div className="principles-cards">
           {site.principles.map((c) => (

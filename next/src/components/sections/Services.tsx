@@ -9,11 +9,11 @@ export default function Services() {
 
   return (
     <>
-      <section className="services container">
+      <section id="skills" className="services container">
         <div id="servicesScroll" className="services-scroll" data-services="" data-captions={JSON.stringify(services.map((s) => s.captions))}>
           <div className="services-switcher">
             <div className="services-top">
-              <p className="body" style={sx("color: var(--grey)")}>SERVICES</p>
+              <p className="body" style={sx("color: var(--grey)")}>SKILLS & TECHNOLOGIES</p>
               <p className="caption"><span data-counter="">01</span> / {pad(n)}</p>
             </div>
             <div className="services-middle">

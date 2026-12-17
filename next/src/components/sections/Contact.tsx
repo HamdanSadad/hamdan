@@ -14,9 +14,13 @@ export default function Contact() {
           <div className="contact-left">
             <ScrollWords as="h2" className="h2 balance" text={contact.heading} />
             <div className="contact-card">
-              <div className="contact-avatar"><img src="/assets/avatar.webp" alt={site.name} loading="lazy" /></div>
-              <a className="body" href={site.phone.href}>{site.phone.label}</a>
+              <div className="contact-avatar"><img src="/assets/icon-home.png" alt={site.name} loading="lazy" /></div>
+              <a className="body" href={site.profile.href} target="_blank" rel="noreferrer">{site.profile.label}</a>
             </div>
+            <blockquote className="contact-quote">
+              <p className="body balance">"{contact.quote}"</p>
+              <footer className="caption muted">{contact.quoteAuthor}</footer>
+            </blockquote>
           </div>
           <div className="contact-right">
             <p className="body-sb" style={sx("color: var(--grey)")}>{contact.label}</p>
@@ -24,6 +28,7 @@ export default function Contact() {
             <form className="form" data-contact-form="">
               <input className="input" type="text" name="name" placeholder="Name" autoComplete="name" />
               <input className="input" type="email" name="email" placeholder="Email" autoComplete="email" required />
+              <input className="input" type="text" name="subject" placeholder="Subject" />
               <textarea className="input" name="message" placeholder="Message" rows={4}></textarea>
               <button type="submit" className="submit is-disabled">
                 <span className="body-sb" data-label="">Send Message</span>

@@ -8,7 +8,7 @@ const { about } = site;
   <div class="about-stage">
     <div class="about-parallax" data-parallax>
       <div class="about-media">
-        <img src="/assets/portrait.webp" alt={`${site.name}, ${site.role.toLowerCase()}`} loading="lazy" />
+        <img src="/assets/icon-home.png" alt={`${site.name}, ${site.role.toLowerCase()}`} loading="lazy" />
       </div>
     </div>
     <div class="about-scrim" aria-hidden="true"></div>
@@ -20,10 +20,11 @@ const { about } = site;
       </div>
       <div class="about-bio-row container">
         <div class="about-bio-col">
-          <p class="body muted">ABOUT</p>
+          <p class="body muted">ABOUT ME</p>
           <ScrollFade>
             <div class="about-paragraphs">
-              <p class="body balance">{about.bio}</p>
+              <p class="body balance">{about.intro}</p>
+              <p class="body balance muted">{about.bio}</p>
               <p class="body balance">
                 {about.contactLead} <a href={`mailto:${site.email}`} style="color: var(--white)">{site.email}</a> {about.contactTail}
               </p>

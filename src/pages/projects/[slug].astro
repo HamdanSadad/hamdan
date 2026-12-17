@@ -24,12 +24,28 @@ const hasBody = Boolean(project.body?.trim());
     <section class="project-hero">
       <div class="project-head">
         <p class="body">{p.category}</p>
-        <h1 class="h1">{p.title}</h1>
+        <h1 class="h1 balance">{p.title}</h1>
         <div class="project-meta">
           <div class="project-meta-col"><p class="body muted">Role</p><p class="body">{p.role}</p></div>
-          <div class="project-meta-col"><p class="body muted">Timeline</p><p class="body">{p.timeline}</p></div>
-          <div class="project-meta-col"><p class="body muted">Completed</p><p class="body">{p.year}</p></div>
+          <div class="project-meta-col"><p class="body muted">Type</p><p class="body">{p.timeline}</p></div>
+          <div class="project-meta-col"><p class="body muted">Year</p><p class="body">{p.year}</p></div>
         </div>
+        {(p.liveUrl || p.repoUrl) && (
+          <div class="project-links">
+            {p.liveUrl && (
+              <a class="btn" href={p.liveUrl} target="_blank" rel="noreferrer">
+                <span class="body-sb">Live Preview</span>
+                <Icon name="arrow-up-right" size={18} />
+              </a>
+            )}
+            {p.repoUrl && (
+              <a class="btn btn-outline" href={p.repoUrl} target="_blank" rel="noreferrer">
+                <span class="body-sb">Source Code</span>
+                <Icon name="arrow-up-right" size={18} />
+              </a>
+            )}
+          </div>
+        )}
       </div>
       <div class="project-cover"><img src={p.cover} alt={p.coverAlt} /></div>
       <div class="project-content">
@@ -52,7 +68,7 @@ const hasBody = Boolean(project.body?.trim());
         <a class="next-link" href={`/projects/${next.id}`} aria-label={`Next project: ${next.data.title}`}>
           <span class="next-text">
             <span class="body">{next.data.category}</span>
-            <span class="h2">{next.data.title}</span>
+            <span class="h2 balance">{next.data.title}</span>
           </span>
           <span class="round-btn" aria-hidden="true"><Icon name="arrow-up-right" size={24} /></span>
         </a>

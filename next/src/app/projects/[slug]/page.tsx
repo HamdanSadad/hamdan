@@ -33,12 +33,28 @@ export default async function Slug({ params }: { params: Promise<{ slug: string 
           <section className="project-hero">
             <div className="project-head">
               <p className="body">{p.category}</p>
-              <h1 className="h1">{p.title}</h1>
+              <h1 className="h1 balance">{p.title}</h1>
               <div className="project-meta">
                 <div className="project-meta-col"><p className="body muted">Role</p><p className="body">{p.role}</p></div>
-                <div className="project-meta-col"><p className="body muted">Timeline</p><p className="body">{p.timeline}</p></div>
-                <div className="project-meta-col"><p className="body muted">Completed</p><p className="body">{p.year}</p></div>
+                <div className="project-meta-col"><p className="body muted">Type</p><p className="body">{p.timeline}</p></div>
+                <div className="project-meta-col"><p className="body muted">Year</p><p className="body">{p.year}</p></div>
               </div>
+              {(p.liveUrl || p.repoUrl) && (
+                <div className="project-links">
+                  {p.liveUrl && (
+                    <a className="btn" href={p.liveUrl} target="_blank" rel="noreferrer">
+                      <span className="body-sb">Live Preview</span>
+                      <Icon name="arrow-up-right" size={18} />
+                    </a>
+                  )}
+                  {p.repoUrl && (
+                    <a className="btn btn-outline" href={p.repoUrl} target="_blank" rel="noreferrer">
+                      <span className="body-sb">Source Code</span>
+                      <Icon name="arrow-up-right" size={18} />
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
             <div className="project-cover"><img src={p.cover} alt={p.coverAlt} /></div>
             <div className="project-content">
@@ -61,7 +77,7 @@ export default async function Slug({ params }: { params: Promise<{ slug: string 
               <a className="next-link" href={`/projects/${next.id}`} aria-label={`Next project: ${next.data.title}`}>
                 <span className="next-text">
                   <span className="body">{next.data.category}</span>
-                  <span className="h2">{next.data.title}</span>
+                  <span className="h2 balance">{next.data.title}</span>
                 </span>
                 <span className="round-btn" aria-hidden="true"><Icon name="arrow-up-right" size={24} /></span>
               </a>

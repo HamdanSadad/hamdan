@@ -1,0 +1,53 @@
+---
+import { getProjects } from "../../lib/site";
+import ScrollWords from "../ScrollWords.astro";
+import Icon from "../Icon.astro";
+
+const projects = await getProjects();
+---
+<section id="featured-projects" class="fp-section container">
+  <div class="fp-header">
+    <p class="body muted">MY WORK</p>
+    <ScrollWords as="h2" class="h2 balance" text="Featured Projects" />
+  </div>
+  <div class="fp-grid">
+    {projects.map((project) => {
+      const p = project.data;
+      return (
+        <article class="fp-card">
+          <a class="fp-media" href={`/projects/${project.id}`} aria-label={`View ${p.title} case study`}>
+            <img src={p.cover} alt={p.coverAlt} loading="lazy" />
+          </a>
+          <div class="fp-body">
+            <div class="fp-meta">
+              <span class="caption muted">{p.category}</span>
+              <span class="caption muted">{p.year}</span>
+            </div>
+            <h3 class="h4 balance">
+              <a href={`/projects/${project.id}`}>{p.title}</a>
+            </h3>
+            <p class="body muted fp-desc">{p.overview}</p>
+            <div class="fp-actions">
+              <a class="fp-pill fp-pill-primary" href={`/projects/${project.id}`}>
+                <span class="caption">Case Study</span>
+                <Icon name="arrow-up-right" size={14} stroke={2} />
+              </a>
+              {p.liveUrl && (
+                <a class="fp-pill" href={p.liveUrl} target="_blank" rel="noreferrer">
+                  <span class="caption">Preview</span>
+                  <Icon name="arrow-up-right" size={14} stroke={2} />
+                </a>
+              )}
+              {p.repoUrl && (
+                <a class="fp-pill" href={p.repoUrl} target="_blank" rel="noreferrer">
+                  <span class="caption">Source Code</span>
+                  <Icon name="arrow-up-right" size={14} stroke={2} />
+                </a>
+              )}
+            </div>
+          </div>
+        </article>
+      );
+    })}
+  </div>
+</section>

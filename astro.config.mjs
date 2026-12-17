@@ -4,7 +4,7 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
   output: "static",
-  site: "https://elias-vent.startfrom.co",
+  site: "https://portofolio-hamdan.web.id",
   // Styles go into the page itself, so the first paint does not wait for a stylesheet request.
   build: { inlineStylesheets: "always" },
   // sitemap-index.xml for search engines; the 404 page is left out.

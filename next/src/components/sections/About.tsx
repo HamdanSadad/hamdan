@@ -13,7 +13,7 @@ export default function About() {
         <div className="about-stage">
           <div className="about-parallax" data-parallax="">
             <div className="about-media">
-              <img src="/assets/portrait.webp" alt={`${site.name}, ${site.role.toLowerCase()}`} loading="lazy" />
+              <img src="/assets/icon-home.png" alt={`${site.name}, ${site.role.toLowerCase()}`} loading="lazy" />
             </div>
           </div>
           <div className="about-scrim" aria-hidden="true"></div>
@@ -25,10 +25,11 @@ export default function About() {
             </div>
             <div className="about-bio-row container">
               <div className="about-bio-col">
-                <p className="body muted">ABOUT</p>
+                <p className="body muted">ABOUT ME</p>
                 <ScrollFade>
                   <div className="about-paragraphs">
-                    <p className="body balance">{about.bio}</p>
+                    <p className="body balance">{about.intro}</p>
+                    <p className="body balance muted">{about.bio}</p>
                     <p className="body balance">
                       {about.contactLead} <a href={`mailto:${site.email}`} style={sx("color: var(--white)")}>{site.email}</a> {about.contactTail}
                     </p>

@@ -32,7 +32,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const A = join(ROOT, 'src');
 const N = join(ROOT, 'next', 'src');
-const SITE_DEFAULT = "(process.env.NEXT_PUBLIC_SITE_URL || 'https://elias-vent-next.startfrom.co')";
+const SITE_DEFAULT = "(process.env.NEXT_PUBLIC_SITE_URL || 'https://portofolio-hamdan.web.id')";
 const HAND = new Set(['layouts/Base.astro', 'components/GoogleAnalytics.astro']);
 const errors = [];
 const err = (file, msg) => errors.push(`${file}: ${msg}`);
@@ -272,13 +272,13 @@ copyTree(join(A, 'content'), join(N, 'content'));
 // lib/: plain TS helpers, with the collection loader swapped for Next's.
 mkdirSync(join(N, 'lib'), { recursive: true });
 for (const f of readdirSync(join(A, 'lib'))) {
-  let s = readFileSync(join(A, 'lib', f), 'utf8').replace(/import\.meta\.env\.PUBLIC_/g, 'process.env.NEXT_PUBLIC_');
+  let s = readFileSync(join(A, 'lib', f), 'utf8').replace(/\r\n/g, '\n').replace(/import\.meta\.env\.PUBLIC_/g, 'process.env.NEXT_PUBLIC_');
   if (f === 'site.ts') {
     // getProjects() reads Astro's content collection; Next's lives in
     // projects-loader.ts (hand-written, same shape). Everything else is shared.
     const before = s;
     s = s.replace(/^import .*"astro:content";\n/m, '')
-      .replace(/(\/\*\*[^*]*\*\/\n)?export async function getProjects\(\)[\s\S]*?\n\}\n/m, '');
+      .replace(/(\/\*\*[^*]*\*\/\n)?export async function getProjects\(\)[\s\S]*?\n\}\n?/m, '');
     if (s === before || /astro:content|getCollection/.test(s)) err('lib/site.ts', 'could not split out the Astro loader');
     s = s.replace(/^(import data from .*\n)/m, `$1export { getProjects } from "./projects-loader";\n`);
   }

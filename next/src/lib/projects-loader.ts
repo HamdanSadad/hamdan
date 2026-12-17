@@ -27,6 +27,8 @@ export type ProjectData = {
   showcaseAlt: string;
   heroImage: string;
   heroAlt: string;
+  liveUrl?: string;
+  repoUrl?: string;
 };
 export interface Project { id: string; data: ProjectData; body: string; rendered: { html: string } }
 

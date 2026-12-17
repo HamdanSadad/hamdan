@@ -1,82 +1,239 @@
 {
-  "name": "Elias Vent",
-  "role": "Product & Motion Designer",
-  "tagline": "Interfaces that move — and move people. A decade turning complex products into simple, living experiences.",
-  "email": "hello@example.com",
-  "phone": { "label": "+1 (202) 555-0142", "href": "tel:+12025550142" },
+  "name": "Hamdan Sadad",
+  "role": "Web Developer",
+  "tagline": "I'm Hamdan, a Web Developer — building immersive web experiences with modern technologies and a passion for interactive design.",
+  "email": "hello@portofolio-hamdan.web.id",
+  "profile": {
+    "label": "github.com/HamdanSadad",
+    "href": "https://github.com/HamdanSadad"
+  },
   "year": "2026",
   "nav": [
     { "label": "Home", "href": "/" },
     { "label": "About", "href": "/#about-alt" },
-    { "label": "Contact me", "href": "/#contact" }
+    { "label": "Experience", "href": "/#experience" },
+    { "label": "Projects", "href": "/#featured-projects" },
+    { "label": "Contact", "href": "/#contact" }
   ],
   "footerNav": [
-    { "label": "Works", "href": "/#work" },
+    { "label": "Projects", "href": "/#featured-projects" },
     { "label": "About", "href": "/#about-alt" },
-    { "label": "Contact me", "href": "/#contact" }
+    { "label": "Experience", "href": "/#experience" },
+    { "label": "Skills", "href": "/#skills" },
+    { "label": "Contact", "href": "/#contact" }
   ],
   "socials": [
-    { "label": "LinkedIn", "href": "https://www.linkedin.com" },
-    { "label": "Twitter (X)", "href": "https://x.com" },
-    { "label": "Threads", "href": "https://www.threads.com" }
+    { "label": "GitHub", "href": "https://github.com/HamdanSadad" },
+    { "label": "Portfolio", "href": "https://portofolio-hamdan.web.id" }
   ],
   "about": {
-    "statement": "I shape the product where design, motion, and code meet, bringing it to life with essential animation",
-    "bio": "I’m Elias, a freelance Product & Motion Designer in Berlin, working remotely. For a decade, I’ve simplified complex products for startups and global brands. Before going independent, I led design at two startups.",
-    "contactLead": "For enquiries or collaborations just reach out to",
-    "contactTail": "and let’s start talking."
+    "statement": "Building immersive web experiences with modern technologies and interactive design",
+    "intro": "I am a passionate frontend engineer dedicated to creating engaging, interactive, and user-centric web experiences. My journey blends a strong foundation in modern frameworks with motion design.",
+    "bio": "Saya adalah seorang Mahasiswa S1 Teknik Informatika di Universitas Muhammadiyah Cirebon dengan passion mendalam di bidang Web Development dan Project Management. Dengan pengalaman mengerjakan berbagai proyek aplikasi dan sistem informasi yang kompleks, saya terus belajar dan mengembangkan kemampuan teknis untuk menciptakan solusi yang tidak hanya functional tetapi juga user-friendly dan scalable.",
+    "contactLead": "I'm currently open for new opportunities — reach out to",
+    "contactTail": "and let's build something extraordinary together."
   },
-  "awards": [
-    { "project": "PACE", "award": "SITE OF THE DAY", "year": "2025", "cover": "/assets/award-pace.webp", "alt": "Interface of mobile app" },
-    { "project": "FAUNA", "award": "DEVELOPER AWARD", "year": "2023", "cover": "/assets/award-fauna.webp", "alt": "Demonstration of the logo on the can" },
-    { "project": "LUMEN", "award": "SITE OF THE DAY", "year": "2024", "cover": "/assets/award-lumen.webp", "alt": "Laptop screen with dashboard" },
-    { "project": "NOVA", "award": "FWA OF THE DAY", "year": "2022", "cover": "/assets/award-nova.webp", "alt": "Phone with a dashboard" },
-    { "project": "HALO", "award": "CSS DESIGN AWARD", "year": "2023", "cover": "/assets/award-halo.webp", "alt": "Mockups with interface" },
-    { "project": "ORBIT", "award": "SITE OF THE DAY", "year": "2024", "cover": "/assets/award-orbit.webp", "alt": "Tablet with a dashboard" },
-    { "project": "VARIOUS PROJECTS", "award": "9 HONORABLE MENTIONS", "year": "2019-25", "cover": "/assets/award-various.webp", "alt": "Tablet with a dashboard" }
+  "experience": [
+    {
+      "period": "Nov 2025 - Feb 2026",
+      "role": "IT Programmer - Magang",
+      "org": "Trusmi Group",
+      "summary": "Mendapatkan jobdesc dan tanggung jawab di berbagai posisi teknis dalam pengembangan perangkat lunak.",
+      "highlights": [
+        "Quality Assurance",
+        "Programmer Fullstack",
+        "UI/UX Designer"
+      ],
+      "cover": "/assets/project-absensi.jpg",
+      "alt": "Minimalist dark-mode software engineering workstation"
+    },
+    {
+      "period": "Jan 2025 - Des 2025",
+      "role": "Ketua Departemen Kaderisasi",
+      "org": "Himpunan Mahasiswa Jurusan Teknik Informatika",
+      "summary": "Memimpin departemen dalam pengembangan sumber daya anggota dan program kerja tahunan.",
+      "highlights": [
+        "Menjadi Ketua Pelaksana acara Pengukuhan Anggota Baru Himpunan Mahasiswa Jurusan Teknik Informatika.",
+        "Menjadi Koordinator dalam acara Latihan Keterampilan Manajemen Mahasiswa.",
+        "Menjadi Wakil Ketua Pelaksana dalam kegiatan Open Recruitment Himpunan Mahasiswa.",
+        "Memimpin divisi kaderisasi dan menyusun strategi pengembangan sumber daya anggota.",
+        "Berkoordinasi dengan pengurus lain untuk merancang program kerja tahunan bidang kaderisasi."
+      ],
+      "cover": "/assets/orbit-4.webp",
+      "alt": "Desktop workstation in warm studio lighting"
+    },
+    {
+      "period": "Sep 2024 - Des 2024",
+      "role": "Petugas Nomor 4 - Administrasi Pemungutan Suara",
+      "org": "Komisi Pemilihan Umum RI",
+      "summary": "Bertugas dalam administrasi pemungutan suara pada pemilihan umum.",
+      "highlights": [
+        "Melakukan verifikasi identitas dan kelayakan pemilih berdasarkan Daftar Pemilih Tetap (DPT).",
+        "Menerima dan mencatat kehadiran pemilih pada daftar hadir.",
+        "Menyerahkan surat suara kepada pemilih dan memastikan prosedur berjalan sesuai ketentuan KPU.",
+        "Memberikan panduan dan informasi kepada pemilih dengan sikap ramah dan profesional.",
+        "Menjaga keamanan dan ketertiban area bilik suara dan kotak suara selama proses berlangsung."
+      ],
+      "cover": "/assets/orbit-10.webp",
+      "alt": "Organized notebook and laptop flatlay on dark surface"
+    },
+    {
+      "period": "Sep 2024 - Des 2024",
+      "role": "Petugas Rekapitulasi - Sirekap",
+      "org": "Komisi Pemilihan Umum RI",
+      "summary": "Mengelola dan menginput hasil penghitungan suara secara digital.",
+      "highlights": [
+        "Menginput hasil penghitungan suara ke dalam aplikasi Sirekap (Sistem Informasi Rekapitulasi).",
+        "Memastikan data hasil penghitungan sesuai dengan formulir C1 Plano yang telah ditandatangani oleh saksi dan ketua KPPS.",
+        "Melakukan pemotretan dan unggah dokumen hasil ke sistem secara akurat dan tepat waktu.",
+        "Berkoordinasi dengan anggota KPPS lain untuk memastikan hasil penghitungan transparan dan bebas dari kesalahan input.",
+        "Menyelesaikan seluruh proses rekapitulasi secara tertib, hingga berita acara diserahkan ke PPS."
+      ],
+      "cover": "/assets/orbit-2.webp",
+      "alt": "Digital analytics interface floating over laptop"
+    },
+    {
+      "period": "Feb 2024 - Des 2024",
+      "role": "Staf Departemen Kaderisasi",
+      "org": "Himpunan Mahasiswa Jurusan Teknik Informatika",
+      "summary": "Berkontribusi aktif dalam berbagai kegiatan organisasi dan kaderisasi mahasiswa.",
+      "highlights": [
+        "Bertugas sebagai Staf Acara dalam kegiatan Musyawarah Mahasiswa.",
+        "Bertugas sebagai Staf Acara dalam Latihan Keterampilan Manajemen Mahasiswa.",
+        "Bertugas sebagai Staf Konsumsi dalam acara Dies Natalis Himasantika ke-12.",
+        "Menjadi Ketua Pelaksana dalam kegiatan Ospek Jurusan Teknik Informatika.",
+        "Berkontribusi aktif dalam perencanaan dan pelaksanaan program kerja kaderisasi."
+      ],
+      "cover": "/assets/orbit-11.webp",
+      "alt": "Dark studio workspace with laptop"
+    },
+    {
+      "period": "Tech Community",
+      "role": "Komunitas Web Developer",
+      "org": "Tech Community",
+      "summary": "Aktif dalam komunitas pengembang web dengan mengerjakan proyek kolaboratif.",
+      "highlights": [
+        "Membuat website landingpage untuk challenge dan ditampilkan pada saat ulang tahun Himpunan Mahasiswa.",
+        "Berkolaborasi dengan tim untuk membuat dan mengembangkan sebuah website organisasi."
+      ],
+      "cover": "/assets/project-dxuan.jpg",
+      "alt": "Modern editorial web design concept"
+    },
+    {
+      "period": "Tech Community",
+      "role": "Komunitas Mobile Developer",
+      "org": "Tech Community",
+      "summary": "Mengikuti pembelajaran intensif pengembangan aplikasi mobile.",
+      "highlights": [
+        "Mengikuti pembelajaran fundamental Flutter dan bahasa pemrograman Dart.",
+        "Mencoba dan menggunakan tools Android Studio.",
+        "Mempelajari bahasa Kotlin dan menyelesaikan proyek pembuatan aplikasi profile card."
+      ],
+      "cover": "/assets/orbit-1.webp",
+      "alt": "Mobile app interface on dark backdrop"
+    }
   ],
   "principles": [
-    { "title": "Design sits at the strategy table", "description": "Good design starts before the first pixel — I get involved early, where the real decisions are made.", "icon": "target", "image": "/assets/principle-1.webp", "alt": "Blurred charcoal and cream abstract streaks" },
-    { "title": "Motion with meaning, never decoration", "description": "Every animation earns its place. I use motion to guide, explain, and make things feel inevitable.", "icon": "sparkles", "image": "/assets/principle-2.webp", "alt": "Blurred blue-grey abstract streaks" },
-    { "title": "Simple, for everyone", "description": "Complexity is easy, clarity is hard. I simplify until the product feels obvious to use.", "icon": "smile", "image": "/assets/principle-3.webp", "alt": "Blurred green abstract streaks" },
-    { "title": "Curious and always learning", "description": "I stay close to new tools and ideas, so your product never feels a step behind.", "icon": "compass", "image": "/assets/principle-4.webp", "alt": "Blurred orange abstract streaks" }
+    {
+      "title": "Web Development",
+      "description": "Mengembangkan aplikasi web responsif dan modern menggunakan PHP Laravel, React JS, dan Vue JS dengan best practices terkini.",
+      "icon": "target",
+      "image": "/assets/principle-1.webp",
+      "alt": "Abstract charcoal and warm cream motion streaks"
+    },
+    {
+      "title": "QA & Testing",
+      "description": "Memastikan kualitas aplikasi melalui testing menyeluruh, automation testing, dan quality assurance yang ketat.",
+      "icon": "sparkles",
+      "image": "/assets/principle-2.webp",
+      "alt": "Abstract blue-grey motion streaks"
+    },
+    {
+      "title": "Project Management",
+      "description": "Mengelola project development dengan metodologi Agile, scrum, dan tools modern untuk delivery yang efisien.",
+      "icon": "compass",
+      "image": "/assets/principle-3.webp",
+      "alt": "Abstract emerald-green motion streaks"
+    },
+    {
+      "title": "Interactive & Motion Design",
+      "description": "Menciptakan antarmuka yang hidup dengan Next.js, GSAP, Tailwind, dan Figma untuk pengalaman pengguna yang intuitif.",
+      "icon": "smile",
+      "image": "/assets/principle-4.webp",
+      "alt": "Abstract warm amber motion streaks"
+    }
   ],
-  "ticker": "DESIGN · MOTION · CODE · AND EVERYTHING IN BETWEEN",
+  "ticker": "WEB DEVELOPMENT · QA & TESTING · PROJECT MANAGEMENT · INTERACTIVE DESIGN · ",
   "services": [
-    { "name": "Product Design", "image": "/assets/orbit-5.webp", "alt": "Analytics dashboard on a laptop resting on a rock", "captions": ["Web & App UI", "User Flows", "Prototyping"] },
-    { "name": "Motion & Interaction", "image": "/assets/orbit-8.webp", "alt": "Two runners in motion with red light trails", "captions": ["Micro-interactions", "Scroll & Transitions", "Prototyped Motion"] },
-    { "name": "Design Systems", "image": "/assets/orbit-4.webp", "alt": "Analytics dashboard on a desktop monitor with cacti", "captions": ["Component Libraries", "Tokens & Foundations", "Documentation"] },
-    { "name": "Brand & Web", "image": "/assets/orbit-3.webp", "alt": "Health platform landing page on a laptop", "captions": ["Visual Identity", "Landing Pages", "Framer Build"] }
+    {
+      "name": "Programming Languages",
+      "image": "/assets/project-absensi.jpg",
+      "alt": "Dark-mode developer workstation monitor",
+      "captions": ["HTML5 · CSS3 · JavaScript", "PHP · Python", "C# · Kotlin"]
+    },
+    {
+      "name": "Frameworks & Libraries",
+      "image": "/assets/project-dxuan.jpg",
+      "alt": "Modern web interface visual concept",
+      "captions": ["Laravel · CodeIgniter", "React JS · Vue JS", "Bootstrap · Flask"]
+    },
+    {
+      "name": "Database & Tools",
+      "image": "/assets/project-coffeshop.jpg",
+      "alt": "Crafted digital tools and production environment",
+      "captions": ["MySQL · Navicat · WinSCP", "Git · Figma", "VS Code · Visual Studio · Android Studio"]
+    }
   ],
   "gallery": {
-    "heading": "Each new project is a step forward — ",
-    "headingMuted": "a chance to learn and grow",
+    "heading": "Check out some of my recent projects — ",
+    "headingMuted": "crafted with Next.js, GSAP, and Tailwind to feel alive",
     "images": [
-      { "src": "/assets/orbit-1.webp", "alt": "Fitness dashboard app on a phone in the dark" },
-      { "src": "/assets/orbit-2.webp", "alt": "Holographic dashboard floating above a glass laptop" },
-      { "src": "/assets/orbit-3.webp", "alt": "Health platform landing page on a laptop" },
-      { "src": "/assets/orbit-4.webp", "alt": "Analytics dashboard on a desktop monitor with cacti" },
-      { "src": "/assets/orbit-5.webp", "alt": "Analytics dashboard on a laptop resting on a rock" },
-      { "src": "/assets/orbit-6.webp", "alt": "Hand holding a phone at golden hour" },
-      { "src": "/assets/orbit-7.webp", "alt": "Laptop showing a dashboard on a red velvet couch" },
-      { "src": "/assets/orbit-8.webp", "alt": "Two runners in motion with red light trails" },
-      { "src": "/assets/orbit-9.webp", "alt": "Project work sample" },
-      { "src": "/assets/orbit-10.webp", "alt": "Project work sample" },
-      { "src": "/assets/orbit-11.webp", "alt": "Project work sample" },
-      { "src": "/assets/orbit-12.webp", "alt": "Project work sample" }
+      { "src": "/assets/project-dxuan.jpg", "alt": "Dxuan Wedding Organizer visual concept" },
+      { "src": "/assets/project-coffeshop.jpg", "alt": "Coffeshop RFC specialty coffee showcase" },
+      { "src": "/assets/project-absensi.jpg", "alt": "Website Absensi Manual dark workstation" },
+      { "src": "/assets/orbit-1.webp", "alt": "Todo Planner Mobile App interface on dark phone" },
+      { "src": "/assets/orbit-4.webp", "alt": "Portal UMKM Desa Leuweung Gajah desktop view" },
+      { "src": "/assets/orbit-2.webp", "alt": "Interactive analytics dashboard concept" },
+      { "src": "/assets/orbit-6.webp", "alt": "Mobile interface held at golden hour" },
+      { "src": "/assets/orbit-10.webp", "alt": "Developer desk with laptop and notebook" },
+      { "src": "/assets/orbit-11.webp", "alt": "Dark architectural laptop workspace" },
+      { "src": "/assets/orbit-9.webp", "alt": "Minimalist dark mobile screen" },
+      { "src": "/assets/principle-1.webp", "alt": "Motion texture study" },
+      { "src": "/assets/principle-4.webp", "alt": "Warm light motion study" }
     ]
   },
   "faq": [
-    { "q": "What kind of work do you take on?", "a": "Product design and interface motion for digital products — mostly startups shaping a first release, and teams rebuilding a core experience. Most engagements combine product design, motion and a design system." },
-    { "q": "How do you work with clients?", "a": "Remotely from Berlin, in focused blocks. A typical project runs six to ten weeks: a week of research and scoping, then design sprints with weekly reviews, ending with a handover of files, motion specs and a system your team can extend." },
-    { "q": "Do you work with development teams?", "a": "Yes. I design in production terms — real components, real states, real motion specs — and stay involved through build so what ships matches what was designed. I can also implement front-end work myself." },
-    { "q": "What does a project cost?", "a": "Every project is quoted as a fixed fee based on scope, so there are no hourly surprises. Retainers are available when product work is ongoing." },
-    { "q": "How soon can you start?", "a": "Usually within two to four weeks. Send a short brief through the form below and you’ll get a reply within a day with availability and next steps." }
+    {
+      "q": "What kind of projects do you build?",
+      "a": "I build responsive web applications, modern landing pages with smooth motion design, e-commerce platforms, UMKM digital catalogs, attendance information systems, and Android apps in Kotlin."
+    },
+    {
+      "q": "What technologies are in your main stack?",
+      "a": "For web development I primarily work with PHP Laravel, CodeIgniter, React JS, Vue JS, Next.js, Tailwind CSS, GSAP, Bootstrap, Flask, and MySQL — supported by Figma, Git, Navicat, WinSCP, and Android Studio for mobile work."
+    },
+    {
+      "q": "How do you combine development, QA, and Project Management?",
+      "a": "From my internship at Trusmi Group and leadership roles at HMJ Teknik Informatika UMC, I bridge UI/UX design, fullstack engineering, rigorous QA testing, and Agile/Scrum coordination so projects ship cleanly and on schedule."
+    },
+    {
+      "q": "Are you open for collaborations or new opportunities?",
+      "a": "Yes! I'm currently open for internships, freelance projects, and collaborative software engineering opportunities. Send a message through the form below and I'll get back to you as soon as possible."
+    }
   ],
   "contact": {
-    "heading": "To start a project, collaborate, or discuss, this is the best place to begin",
-    "label": "GET IN TOUCH",
-    "text": "Tell me a bit about what you're working on — I'll get back to you within a day"
+    "heading": "Let's build something extraordinary together.",
+    "label": "SEND A MESSAGE",
+    "text": "I'm currently open for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!",
+    "quote": "Design is not just what it looks like and feels like. Design is how it works.",
+    "quoteAuthor": "— Steve Jobs"
   },
-  "ring": ["/assets/ring-1.webp", "/assets/ring-2.webp", "/assets/ring-3.webp", "/assets/ring-4.webp", "/assets/ring-5.webp", "/assets/ring-6.webp", "/assets/ring-7.webp"]
+  "ring": [
+    "/assets/project-dxuan.jpg",
+    "/assets/project-coffeshop.jpg",
+    "/assets/project-absensi.jpg",
+    "/assets/orbit-1.webp",
+    "/assets/orbit-4.webp",
+    "/assets/orbit-10.webp",
+    "/assets/orbit-11.webp"
+  ]
 }

@@ -5,13 +5,22 @@ import Icon from '@/components/Icon';
 
 export default async function Hero() {
   const projects = await getProjects();
-  const slides = projects.map((p) => ({
-    src: p.data.heroImage,
-    alt: p.data.heroAlt,
-    category: p.data.category,
-    title: p.data.title,
-    link: `/projects/${p.id}`,
-  }));
+  const slides = projects.map((p) => {
+    let offset = 0;
+    const words = p.data.title.split(" ").map((word) => {
+      const letters = word.split("").map((ch) => ({ ch, delay: (0.12 + offset++ * 0.025).toFixed(2) }));
+      offset += 1;
+      return letters;
+    });
+    return {
+      src: p.data.heroImage,
+      alt: p.data.heroAlt,
+      category: p.data.category,
+      title: p.data.title,
+      words,
+      link: `/projects/${p.id}`,
+    };
+  });
   const n = slides.length;
 
   return (
@@ -28,8 +37,13 @@ export default async function Hero() {
                       <a className="pc-ref-link" href={s.link} aria-label={`Open ${s.title}`}>
                         <span className="pc-ref-ltr pc-cat">{s.category}</span>
                         <h2 className="pc-title">
-                          {s.title.split("").map((ch, li) => (
-                            <span className="pc-ref-ltr" style={sx(`transition-delay: ${(0.12 + li * 0.03).toFixed(2)}s`)}>{ch}</span>
+                          {s.words.map((word, wi) => (
+                            <span className="pc-word">
+                              {word.map((l) => (
+                                <span className="pc-ref-ltr" style={sx(`transition-delay: ${l.delay}s`)}>{l.ch}</span>
+                              ))}
+                              {wi < s.words.length - 1 && <span className="pc-ref-ltr"> </span>}
+                            </span>
                           ))}
                         </h2>
                         <span className="pc-ref-btn" aria-hidden="true"><Icon name="carousel-arrow" size={22} /></span>
@@ -54,7 +68,14 @@ export default async function Hero() {
                     <div className="pc-center">
                       <a className="pc-ref-link" href={s.link} aria-label={`Open ${s.title}`}>
                         <span className="pc-ref-ltr pc-cat">{s.category}</span>
-                        <h2 className="pc-title">{s.title.split("").map((ch) => <span className="pc-ref-ltr">{ch}</span>)}</h2>
+                        <h2 className="pc-title">
+                          {s.words.map((word, wi) => (
+                            <span className="pc-word">
+                              {word.map((l) => <span className="pc-ref-ltr">{l.ch}</span>)}
+                              {wi < s.words.length - 1 && <span className="pc-ref-ltr"> </span>}
+                            </span>
+                          ))}
+                        </h2>
                         <span className="pc-ref-btn" aria-hidden="true"><Icon name="carousel-arrow" size={22} /></span>
                       </a>
                     </div>

@@ -16,7 +16,7 @@ export default function Footer() {
             <a className="body" href={`mailto:${site.email}`}>{site.email}</a>
             <div className="footer-available">
               <span className="footer-dot" aria-hidden="true"></span>
-              <p className="body">Available for work</p>
+              <p className="body">Open for new opportunities</p>
             </div>
           </div>
           <div className="footer-col footer-social">
