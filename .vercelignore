@@ -1,5 +1,4 @@
-# The Astro demo deploys from this folder; the Next.js build in next/ deploys on its own.
-next
+# Keep next/ unignored so Vercel can deploy with Root Directory = next.
 zips
 tools
 .baseline-dist
